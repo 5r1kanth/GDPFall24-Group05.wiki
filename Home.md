@@ -1,6 +1,6 @@
-Welcome to the Chaduvuko wiki!
-Online Learning Platform
-Brief Description: A platform offering a variety of online courses with video lectures, quizzes, and certificates of completion.
+# Welcome to the Chaduvuko wiki!
+## Online Learning Platform
+**Brief Description:** A platform offering a variety of online courses with video lectures, quizzes, and certificates of completion.
 * Course creation and management by instructors.
 * Video streaming and downloadable course materials.
 * Quizzes and automated grading.
