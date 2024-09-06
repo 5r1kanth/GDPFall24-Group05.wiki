@@ -2,9 +2,9 @@ Welcome to the online learning platform wiki!
 
 Name: Srikanth Pamulapati
 
-GitHub username:
+Github/GitLab/Bitbucket username: 
 
-Link to GitHub Page: 
+link to Github/gitlab/bitbucket page:  
 
 Strengths: Have strong problem solving skills along with qualities like working in teams, Web application Development.
 Areas of improvement: need to improve my skills in database management. I feel less confident with aspects like database design, optimization, and management, and Data Structures and Algorithms.
@@ -13,9 +13,9 @@ External experience and skills: I have 4.5 years of experience in the IT industr
 
 Name: Viplav Billa
 
-GitHub username: 
+Github/GitLab/Bitbucket username: 
 
-Link to GitHub Page: 
+link to Github/gitlab/bitbucket page:
 
 Strengths: Strong analytical skills and proficiency in HTML, CSS, JavaScript, and Java programming languages.
 Areas of improvement: Need to get practical experience on Java skills and in advanced topics such as Data Structures and Algorithms.
@@ -24,9 +24,9 @@ External experience and skills: Experience on python, Machine learning.
 
 Name: Bharath Simha Reddy Kothpeta
 
-GitHub username: 
+Github/GitLab/Bitbucket username: 
 
-Link to GitHub Page: 
+link to Github/gitlab/bitbucket page:
 
 Strengths: Python Developer
 Areas of improvement: Java Skills
@@ -35,9 +35,9 @@ External experience and skills: Experienced in various projects and proficient i
 
 Name: Sai Charan Reddy Suravarapu
 
-GitHub username: 
+Github/GitLab/Bitbucket username: 
 
-Link to GitHub Page: 
+link to Github/gitlab/bitbucket page: 
 
 Strengths: Full Stack Developer
 Areas of improvement: Recent Versions of front end frameworks
@@ -46,9 +46,9 @@ External experience and skills: Experienced as a full stack developer at LTI Min
 
 Name: B Priyanka
 
-GitHub username: priyanka-b-dev
+Github/GitLab/Bitbucket username: priyanka-b-dev
 
-Link to GitHub Page: https://github.com/priyanka-b-dev
+link to Github/gitlab/bitbucket page: https://github.com/priyanka-b-dev
 
 Strengths: I am good at analytical thinking and solving problems. I also do well with technical skills. My communication skills are strong too, demonstrated by my successful presentations
 Areas of improvement: I’m not as comfortable with advanced statistics and coding. To improve, I’m using extra resources and practicing more.
