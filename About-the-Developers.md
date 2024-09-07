@@ -28,5 +28,21 @@
 **External experience and skills:** Experienced in various projects and proficient in Python, HTML, CSS, JavaScript, and MySQL
 
 
+## Sai Charan Reddy Suravarapu
+ 
+**Username:** saicharanreddysuravarapu
+ 
+[Github Link](https://github.com/saicharanreddysuravarapu)
+ 
+**Strengths:** Full Stack Developer
+ 
+**Areas of improvement:** Java Skills
+ 
+**Areas of interest:** Developer, Tester
+ 
+**External experience and skills:** Experienced as a Full Stack Developer at LTI Mindtree, with expertise in HTML, CSS, JavaScript, Java, Python and MySQL. 
+ 
+
+
 
  
