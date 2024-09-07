@@ -41,6 +41,21 @@
 **Areas of interest:** Developer, Tester
  
 **External experience and skills:** Experienced as a Full Stack Developer at LTI Mindtree, with expertise in HTML, CSS, JavaScript, Java, Python and MySQL. 
+
+
+## Viplav Billa
+
+**Username:** ViplavBilla
+ 
+[Github Link](https://github.com/ViplavBilla)
+ 
+**Strengths:** Strong analytical skills and proficiency in HTML, CSS, Javascript, and Java programming languages.
+ 
+**Areas of improvement:** Need to get practical experience on Java skills and in advanced topics such as Data Structures and Algorithms.
+ 
+**Areas of interest:** Full stack development.
+ 
+**External experience and skills:** Experience on python, Machine learning.
  
 
 
