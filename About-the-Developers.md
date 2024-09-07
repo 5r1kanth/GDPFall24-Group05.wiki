@@ -56,6 +56,20 @@
 **Areas of interest:** Full stack development.
  
 **External experience and skills:** Experience on python, Machine learning.
+
+## Priyanka Bolem
+ 
+**Username:** priyanka-b-dev
+ 
+[Github Link](https://github.com/priyanka-b-dev)
+ 
+**Strengths:**  I'm good at analytical thinking and solving problems. I also do well with technical skills. My communication skills are strong too, demonstrated by my successful presentations.
+ 
+**Areas of improvement:** I’m not as comfortable with advanced statistics and coding. To improve, I’m using extra resources and practicing more.
+ 
+**Areas of interest:** I’m interested in AI, data science, and machine learning.
+ 
+**External experience and skills:** C, SQL, .Net.
  
 
 
