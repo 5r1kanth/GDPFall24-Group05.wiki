@@ -7,3 +7,5 @@
 ## [**Client Meeting Minutes 1**](https://github.com/5r1kanth/Chaduvuko/wiki/Client-Meeting-Minutes-I)
 
 ## [Problem Statement (Draft 1)](https://github.com/5r1kanth/Chaduvuko/wiki/Problem-Statement-(Draft-1))
+
+## [Project Charter (Iteration 1)](https://github.com/5r1kanth/Chaduvuko/wiki/Project-Charter-(Iteration-1))
