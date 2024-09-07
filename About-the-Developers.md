@@ -13,5 +13,20 @@
 **External experience and skills:** I have 4.5 years of experience in the IT industry, I am familiar with Figma for designing user interfaces and prototyping, and I have experience with various technologies and frameworks beyond my coursework, including the Spring Framework. Worked on Oracle application testing suite.
 
 
+## Bharath Simha Reddy Kothpeta
+ 
+**Username:** kothapetaBharathSimhaReddy
+ 
+[Github Link](https://github.com/kothapetaBharathSimhaReddy)
+ 
+**Strengths:** Python Developer
+ 
+**Areas of improvement:** Java Skills
+ 
+**Areas of interest:** Designer, Developer
+ 
+**External experience and skills:** Experienced in various projects and proficient in Python, HTML, CSS, JavaScript, and MySQL
+
+
 
  
