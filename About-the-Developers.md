@@ -1,6 +1,7 @@
-Welcome to the online learning platform wiki!
+Welcome to the online learning platform wiki! - Developer Details
 Srikanth Pamulapati
 Username: 5r1kanth
+
 [Github Link](https://github.com/5r1kanth)
 
 Strengths: Have strong problem solving skills along with qualities like working in teams, Web application Development.
