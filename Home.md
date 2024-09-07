@@ -4,4 +4,4 @@
 
 ## [**About the Developers**](https://github.com/5r1kanth/Chaduvuko/wiki/About-the-Developers)
 
-## [**Client Meeting Minutes 1**](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Client-Meeting-Minutes-I)
+## [**Client Meeting Minutes 1**](https://github.com/5r1kanth/Chaduvuko/wiki/Client-Meeting-Minutes-I)
