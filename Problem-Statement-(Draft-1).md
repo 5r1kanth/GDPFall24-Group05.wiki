@@ -9,3 +9,6 @@ The system also has problems with assessments and feedback. Users often experien
 Furthermore, the platform’s notification system is not effective, causing users to miss updates on new courses, deadlines, and important announcements. Without timely reminders, users may overlook key aspects of their learning, leading to missed opportunities and incomplete goals.
 
 Finally, the lack of personalized learning paths and course recommendations makes it hard for users to find courses that fit their personal goals and career plans. This results in a less focused and less effective learning experience.
+
+# Problem Description: 
+A big problem with existing platform is that it doesn’t adjust to each learner's needs. It often provides the same material to everyone, which can be too easy or too hard depending on the learner's background and learning style. This one-size-fits-all approach can make learning frustrating and less effective. Improving the platform by customizing content based on each learner’s progress and offering various types of instruction could make learning more engaging and successful.
