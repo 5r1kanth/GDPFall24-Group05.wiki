@@ -1,4 +1,4 @@
-# Functional Requirements for Online Learning Platform
+### Functional Requirements for Online Learning Platform
 
 1. **Adaptive Content Delivery**
    - The system SHALL track each learner’s progress and adjust course difficulty based on their performance.
