@@ -3,7 +3,7 @@
 **Brief Description:** A platform offering a variety of online courses with video lectures, quizzes, and certificates of completion.
 
 - [**About the Developers**](https://github.com/5r1kanth/Chaduvuko/wiki/About-the-Developers)
-- **Client Meeting Meetings**
+- **Client Meeting Minutes**
   - [**Client Meeting Minutes I**](https://github.com/5r1kanth/Chaduvuko/wiki/Client-Meeting-Minutes-I)
   - [**Client Meeting Minutes II**](https://github.com/5r1kanth/Chaduvuko/wiki/Client-Meeting-Minutes-II)
 - [**Problem Statement (Draft 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Problem-Statement-(Draft-1))
