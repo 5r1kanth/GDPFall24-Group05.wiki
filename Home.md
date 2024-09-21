@@ -10,3 +10,4 @@
 - [**Project Charter (Iteration 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Project-Charter-(Iteration-1))
 - [**Functional Requirements List (Iteration 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Functional-Requirements-List-(Iteration-1))
 - [**Use Cases (Iteration 1)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Use-Cases-(Iteration-1))
+- [**Proposed Prototypes**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/List-of-Proposed-Prototypes)
