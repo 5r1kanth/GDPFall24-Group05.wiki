@@ -1,15 +1,12 @@
-# Welcome to the Chaduvuko wiki!
-## Online Learning Platform
+## Online Learning Platform - Group 5
+
 **Brief Description:** A platform offering a variety of online courses with video lectures, quizzes, and certificates of completion.
 
-## [**About the Developers**](https://github.com/5r1kanth/Chaduvuko/wiki/About-the-Developers)
-
-## [**Client Meeting Minutes I**](https://github.com/5r1kanth/Chaduvuko/wiki/Client-Meeting-Minutes-I)
-
-## [Problem Statement (Draft 1)](https://github.com/5r1kanth/Chaduvuko/wiki/Problem-Statement-(Draft-1))
-
-## [Project Charter (Iteration 1)](https://github.com/5r1kanth/Chaduvuko/wiki/Project-Charter-(Iteration-1))
-
-## [Functional Requirements List (Iteration 1)](https://github.com/5r1kanth/Chaduvuko/wiki/Functional-Requirements-List-(Iteration-1))
-
-## [**Client Meeting Minutes II**](https://github.com/5r1kanth/Chaduvuko/wiki/Client-Meeting-Minutes-II)
+- [**About the Developers**](https://github.com/5r1kanth/Chaduvuko/wiki/About-the-Developers)
+- **Client Meeting Meetings**
+  - [**Client Meeting Minutes I**](https://github.com/5r1kanth/Chaduvuko/wiki/Client-Meeting-Minutes-I)
+  - [**Client Meeting Minutes II**](https://github.com/5r1kanth/Chaduvuko/wiki/Client-Meeting-Minutes-II)
+- [**Problem Statement (Draft 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Problem-Statement-(Draft-1))
+- [**Project Charter (Iteration 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Project-Charter-(Iteration-1))
+- [**Functional Requirements List (Iteration 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Functional-Requirements-List-(Iteration-1))
+- [**Use Cases (Iteration 1)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Use-Cases-(Iteration-1))
