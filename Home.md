@@ -12,5 +12,5 @@
   - [**Functional Requirements List (Iteration 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Functional-Requirements-List-(Iteration-1))
   - [**Functional Requirements List (Iteration 1) - Updated**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Functional-Requirements-(Iteration-1)-%E2%80%90-Updated)
 - [**Use Cases (Iteration 1)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Use-Cases-(Iteration-1))
-- [**Proposed Prototypes**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/List-of-Proposed-Prototypes)
+- [**Proposed Prototypes**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Proposed-Prototypes)
 - [**Requirement Engineering - Updated**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Investigation:-Requirements-Engineering-%E2%80%90-Updated)
