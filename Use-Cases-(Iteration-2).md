@@ -103,4 +103,4 @@
   2. The system processes the requests and returns appropriate responses.
 - **Postconditions**: The developer successfully manages data through the API.
 
-[FlowChart](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Flowchart_GDPGroup05.svg)
+![FlowChart](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Flowchart_GDPGroup05.svg)
