@@ -14,6 +14,7 @@
   - [**Functional Requirements List (Iteration 2)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Functional-Requirements-(Iteration-2))
 - **Non-Functional Requirements**
   - [**Non-Functional Requirements List (Iteration 1)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Non%E2%80%90Functional-Requirements-List-(Iteration-1))
+  - [**Non-Functional Requirements List (Iteration 2)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Non%E2%80%90Functional-Requirements-List-(Iteration-2))
 - **Use Cases**
   - [**Use Cases (Iteration 1)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Use-Cases-(Iteration-1))
   - [**Use Cases (Iteration 2)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Use-Cases-(Iteration-2))
