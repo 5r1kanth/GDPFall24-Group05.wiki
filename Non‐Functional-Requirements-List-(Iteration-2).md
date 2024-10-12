@@ -33,10 +33,10 @@
 - There must not be unexpected outages or crashes, particularly during peak usage times.
 
 ## 9. Performance
-- Login and page load times should be under 3 seconds.
+- Login and page load times should be faster.
 - Videos should start playing within the least amount of time after clicking.
 - Downloadable materials should be ready within the shortest time possible.
 
 ## 10. Availability
-- The platform should maintain an uptime of 99.5%.
+- The platform should maintain an uptime at all times.
 - Regular backups should be performed to prevent data loss.
