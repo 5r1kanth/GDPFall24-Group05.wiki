@@ -21,4 +21,6 @@
   - [**Use Cases (Iteration 2) - Updated**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Use-Cases-(Iteration-2)-%E2%80%90-Updated)
 - [**Proposed Prototypes**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Proposed-Prototypes)
 - [**Requirement Engineering - Updated**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Investigation:-Requirements-Engineering-%E2%80%90-Updated)
-- [**Data Management Plan (Iteration 1)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Data-Management-Plan-(Iteration-1))
+- **Data Management Plan**
+  - [**Data Management Plan (Iteration 1)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Data-Management-Plan-(Iteration-1))
+  - [**Data Management Plan (Iteration 2)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Data-Management-Plan-(Iteration-2))
