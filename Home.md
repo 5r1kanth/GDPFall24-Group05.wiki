@@ -6,7 +6,9 @@
 - **Client Meeting Minutes**
   - [**Client Meeting Minutes I**](https://github.com/5r1kanth/Chaduvuko/wiki/Client-Meeting-Minutes-I)
   - [**Client Meeting Minutes II**](https://github.com/5r1kanth/Chaduvuko/wiki/Client-Meeting-Minutes-II)
-- [**Problem Statement (Draft 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Problem-Statement-(Draft-1))
+- **Problem Statement**
+  - [**Problem Statement (Draft 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Problem-Statement-(Draft-1))
+  - [**Problem Statement (Draft 2)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Problem-Statement-(Draft-2))
 - [**Project Charter (Iteration 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Project-Charter-(Iteration-1))
 - **Functional Requirements**
   - [**Functional Requirements List (Iteration 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Functional-Requirements-List-(Iteration-1))
