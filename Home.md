@@ -28,3 +28,4 @@
 - **Data Management Plan**
   - [**Data Management Plan (Iteration 1)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Data-Management-Plan-(Iteration-1))
   - [**Data Management Plan (Iteration 2)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Data-Management-Plan-(Iteration-2))
+- [**Seed Data**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Seed-Data)
