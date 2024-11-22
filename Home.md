@@ -14,6 +14,7 @@
   - [**Functional Requirements List (Iteration 1)**](https://github.com/5r1kanth/Chaduvuko/wiki/Functional-Requirements-List-(Iteration-1))
   - [**Functional Requirements List (Iteration 1) - Updated**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Functional-Requirements-(Iteration-1)-%E2%80%90-Updated)
   - [**Functional Requirements List (Iteration 2)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Functional-Requirements-(Iteration-2))
+  - [**Functional Requirements List - Final**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Functional-Requirements-List-%E2%80%90-Final)
 - **Non-Functional Requirements**
   - [**Non-Functional Requirements List (Iteration 1)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Non%E2%80%90Functional-Requirements-List-(Iteration-1))
   - [**Non-Functional Requirements List (Iteration 2)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Non%E2%80%90Functional-Requirements-List-(Iteration-2))
