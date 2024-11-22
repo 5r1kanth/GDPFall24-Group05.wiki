@@ -33,3 +33,5 @@
 - **Seed Data**
   - [**Seed Data**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Seed-Data)
   - [**Seed Data - Updated**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Seed-Data-%E2%80%90-Updated)
+- **Software requirements specification (SRS)**
+  - [**Software requirements specification (SRS)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Software-requirements-specification-(SRS))
