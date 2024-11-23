@@ -59,9 +59,9 @@
 
 ## Priyanka Bolem
  
-**Username:** priyanka-b-dev
+**Username:** priyankabolem
  
-[Github Link](https://github.com/priyanka-b-dev)
+[Github Link](https://github.com/priyankabolem)
  
 **Strengths:**  I'm good at analytical thinking and solving problems. I also do well with technical skills. My communication skills are strong too, demonstrated by my successful presentations.
  
