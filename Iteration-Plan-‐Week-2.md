@@ -23,6 +23,8 @@
 | Sai Charan Reddy Suravarapu        | Providing Feedback                 | After a login the user is shown some message to check the attempt is successful are not. |
 | Priyanka Bolem                     | Forgot Password                    | When the user clicks the forgot password button, they get to change their password. |
 
+---
+
 ## A concrete plan for demonstrating that every task has been completed.
  - Ensuring that each task is completed by regularly checking the code and ensuring that coding part is good without any errors. 
  - Making the login page responsive without any problems.
