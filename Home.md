@@ -36,4 +36,4 @@
 - **Software requirements specification (SRS)**
   - [**Software requirements specification (SRS)**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Software-requirements-specification-(SRS))
 - **Iteration Plans**
-  - [**Iteration plan - Week 02**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Iteration-Plan-%E2%80%90Week-2)
+  - [**Iteration plan - Week 02**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Iteration-Plan-%E2%80%90-Week-2)
