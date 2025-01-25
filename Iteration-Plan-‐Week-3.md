@@ -24,3 +24,8 @@
 |    Srikanth Pamulapati             | Implement Interactive Features       | Add search and filtering functionality to allow users to search for specific courses. |
 
 ---
+
+## A concrete plan for demonstrating that every task has been completed.
+ - Ensuring that each task is completed by regularly checking the code and ensuring that coding part is good without any errors. 
+ - Making the dashboard page responsive without any problems.
+ - By using fake user credentials to check the functionality of the each task.
