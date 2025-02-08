@@ -4,7 +4,7 @@
 
 | Task                              | Reason for Incompletion                                                                 |
 |-----------------------------------|---------------------------------------------------------------------------------------|
-| Creation of the dashboard page| Completed the dashboard for the instructors but there is pending work in developing user dashboard due to insufficient time  |
+| Creation of the dashboard page| Completed the dashboard for the users but there is pending work in developing instructors dashboard due to insufficient time  |
 
 ---
 
