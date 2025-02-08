@@ -18,7 +18,7 @@
 |-----------------------------------|-----------------------------------|----------------------------------------------------|
 | Viplav Billa                       | Design the user interface for dashboard(Instructor) page          | Design the visual layout of the dashboard to ensure a clean, user-friendly experience. |
 | Priyanka Bolem                     |  Reset password | Creating reset button and make sure it is working properly. |
-| Bharath Simha Reddy Kothapeta      |Backend controller functions | Design the backend controller functions for the instructor dashboard. |
+| Bharath Simha Reddy Kothapeta      |Backend controller functions | Develop the backend controller functions for the instructor dashboard. |
 | Sai Charan Reddy Suravarapu        |  Unit testing for dashboard| Writing test cases for instructor dashboard. |
 |    Srikanth Pamulapati             | Sql query execution for dashboard   | Writing queries to store and fetch course videos from the database. |
 
