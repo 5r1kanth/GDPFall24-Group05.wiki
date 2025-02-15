@@ -16,11 +16,11 @@
 
 | Student                           | Task                              | Verification                                       |
 |-----------------------------------|-----------------------------------|----------------------------------------------------|
-| Srikanth Pamulapati                       | Course Module & Videos       | Developing the functionalities for course module and videos |
-| Priyanka Bolem                     |  Quiz | Allows the instructor to create quiz for the students |
-| Bharath Simha Reddy Kothapeta      |Assignments | Allows the instructor to create the assignments for the students. |
-| Sai Charan Reddy Suravarapu        |  Assignments | Allows the user to complete the assignment in the dashboard. |
-| Viplav Billa         | Videos | Allows the user to check the videos in the course created by the instructor. |
+| Viplav Billa                    | Course Module & Videos (Instructors)      | Developing the functionalities for course module and videos |
+| Priyanka Bolem                     |  Quiz (Instructors)| Allows the instructor to create quiz for the students |
+| Bharath Simha Reddy Kothapeta      |Assignments (Instructors) | Allows the instructor to create the assignments for the students. |
+| Sai Charan Reddy Suravarapu        |  Assignments (User) | Allows the user to complete the assignment in the dashboard. |
+| Srikanth Pamulapati        | Videos (Users) | Allows the user to check the videos in the course created by the instructor. |
 
 ---
 
