@@ -4,7 +4,7 @@
 
 | Task                              | Reason for Incompletion                                                                 |
 |-----------------------------------|---------------------------------------------------------------------------------------|
-| Creation of the dashboard page| Completed creating dashboard for user and instructor but due to technical problems and time management we couldn't develop all functionalities. |
+| Completion of the dashboard page| Completed creating dashboard for user and instructor but due to technical problems and time management we couldn't develop all functionalities. |
 
 ---
 
