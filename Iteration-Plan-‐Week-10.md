@@ -16,11 +16,12 @@
 
 | Student                           | Task                              | Verification                                       |
 |-----------------------------------|-----------------------------------|----------------------------------------------------|
-| Viplav Billa                       | 1. Develop backend APIs for submitting quizzes. 2. Ensure the API properly stores responses with validation. | Verify API endpoints work correctly, store responses, and return expected data. |
-| Bharath Simha Reddy Kothapeta              | 1.Work on frontend tasks for quiz submission (managing API requests, handling errors). 2. Display confirmation messages on successful quiz submission.| Verify frontend correctly sends quiz data, receives a response, and handles errors.|
-| Srikanth Pamulapati       | 1. Develop backend APIs for calculating and providing quiz results.2. Implement logic for grading and returning scores.| Validate that results are accurately calculated and returned properly via API |
-| Sai Charan Reddy Suravarapu        |1. Develop frontend course detail view to fetch and display course details. 2. Implement an enrollment option for students.           | Check that course details are displayed correctly, and the enrollment feature works as expected. |
-| Priyanka Bolem                     | 1. Create an assignment submission feature in the student dashboard (frontend). 2. Develop backend APIs to handle submitted assignments.| Ensure assignments can be submitted via UI and are stored correctly via API. |
+| Viplav Billa                          | 1. Develop backend APIs for submitting quizzes.<br>2. Ensure the API properly stores responses with validation. | Verify API endpoints work correctly, store responses, and return expected data.              |
+| Bharath Simha Reddy Kothapeta         | 1. Work on frontend tasks for quiz submission (managing API requests, handling errors).<br>2. Display confirmation messages on successful quiz submission. | Verify frontend correctly sends quiz data, receives a response, and handles errors.         |
+| Srikanth Pamulapati                   | 1. Develop backend APIs for calculating and providing quiz results.<br>2. Implement logic for grading and returning scores. | Validate that results are accurately calculated and returned properly via API.               |
+| Sai Charan Reddy Suravarapu           | 1. Develop frontend course detail view to fetch and display course details.<br>2. Implement an enrollment option for students. | Check that course details are displayed correctly, and the enrollment feature works as expected. |
+| Priyanka Bolem                        | 1. Create an assignment submission feature in the student dashboard (frontend).<br>2. Develop backend APIs to handle submitted assignments. | Ensure assignments can be submitted via UI and are stored correctly via API.                 |
+
 
 ---
 
