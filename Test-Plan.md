@@ -66,31 +66,39 @@ For each functional requirement, the following will be created:
 
 ### 4.1 User Authentication
 
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-| FR 11.1 | System authenticates correct credentials | Unit | | |
-| FR 11.1 | System warns invalid credentials | Unit | | |
-| FR 11.1 | User Update for password reset| Unit | | |
-| FR 11.1 | User sign in/ sign out| Unit | | |
+| Requirement | Test Case Description                     | Test Type | Person Responsible | Completed |
+|-------------|-------------------------------------------|-----------|--------------------|-----------|
+| FR 11.1     | System authenticates correct credentials  | Unit      |                    |           |
+| FR 11.1     | System warns on invalid credentials       | Unit      |                    |           |
+| FR 11.1     | User update for password reset           | Unit      |                    |           |
+| FR 11.1     | User sign in/sign out                    | Unit      |                    |           |
+
 
 ### 4.2 Course Creation and Course Management
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-| FR 1.1 | Test Create Course | Unit | | |
-| FR 2.1 | Test Update Course | Unit | | |
-| FR 1.3 | Test Delete Course| Unit | | |
+| Requirement | Test Case Description  | Test Type | Person Responsible | Completed |
+|------------|------------------------|-----------|--------------------|-----------|
+| FR 1.1     | Test Create Course     | Unit      |                    |           |
+| FR 2.1     | Test Update Course     | Unit      |                    |           |
+| FR 1.3     | Test Delete Course     | Unit      |                    |           |
+
 
 ### 4.3 Video Streaming
 
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-| FR 2.2,1.1 | Test creating lectures, quizzes | Unit | | |
-| FR 2.1 | Test Updating lectures, quizzes| Unit | | |
-| FR 2.1 | Test deleting lectures, quizzes | Unit | | |
+| Requirement  | Test Case Description               | Test Type | Person Responsible | Completed |
+|-------------|-------------------------------------|-----------|--------------------|-----------|
+| FR 2.2, 1.1 | Test creating lectures, quizzes    | Unit      |                    |           |
+| FR 2.1      | Test updating lectures, quizzes    | Unit      |                    |           |
+| FR 2.1      | Test deleting lectures, quizzes    | Unit      |                    |           |
+
 
 ### 4.4 Quizzes
 
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-| FR 5.1 | Test quiz creation | Unit | | |
-| FR 2.1 | Test quiz update | Unit | | |
-| FR 2.1 | Test quiz deletion| Unit | | |
+| Requirement | Test Case Description  | Test Type | Person Responsible | Completed |
+|-------------|------------------------|-----------|--------------------|-----------|
+| FR 5.1      | Test quiz creation      | Unit      |                    |           |
+| FR 2.1      | Test quiz update        | Unit      |                    |           |
+| FR 2.1      | Test quiz deletion      | Unit      |                    |           |
+
 
 
 
