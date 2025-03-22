@@ -153,7 +153,7 @@ Cloudinary is used to store user profile images and course-related resources suc
 
 ### Steps to Set Up Cloudinary  
 
-1. Sign up for a Cloudinary account at [Cloudinary](https://cloudinary.com).  
+1. Sign up for a Cloudinary account at Cloudinary.  
 2. Obtain your **Cloud Name**, **API Key**, and **API Secret** from the Cloudinary dashboard.  
 3. Add these details to your `.env` file:  
 
