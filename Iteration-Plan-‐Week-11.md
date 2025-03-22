@@ -4,7 +4,7 @@
 
 | Task                              | Reason for Incompletion                                                                 |
 |-----------------------------------|---------------------------------------------------------------------------------------|
-| Develop frontend course detail view to fetch and display course details. |There are small errors in the code that needs to be resolved.|
+| Develop frontend course detail view to fetch and display course details. |There are small errors in display course code that needs to be resolved.|
 
 ---
 
