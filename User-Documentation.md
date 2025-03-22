@@ -19,8 +19,7 @@ Before starting, ensure the following software is installed:
 
 ### Project Setup  
 1. Clone the project repository from GitHub:  
-   ```bash
-   .git clone <repository-url>
+   .git clone [repository-url](https://github.com/5r1kanth/GDPFall24-Group05)
 
 2. Navigate to the project directory:
    ```bash
