@@ -138,14 +138,6 @@ Before starting, ensure the following software is installed:
     FOREIGN KEY (UserID) REFERENCES Users(UserID),
     FOREIGN KEY (CourseID) REFERENCES Courses(CourseID));
 
-### Update database & other credentials in the .env file:
-* SERVER_PORT=
-* DB_HOST=
-* DB_PORT=
-* DB_USER=
-* DB_PASSWORD=
-* DB_NAME=
-* JWT_KEY=
 
 ## Cloudinary API Setup  
 
