@@ -46,5 +46,6 @@
   - [**Iteration plan - Week 11**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Iteration-Plan-%E2%80%90Week-11)
 - **Test Plans**
   - [**Test Plan**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Test-Plan)
+  - [**Test Plan - Updated**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Test-Plan-%E2%80%90-Updated)
 - **User Documentation**
   - [**User Documentation**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/User-Documentation)
