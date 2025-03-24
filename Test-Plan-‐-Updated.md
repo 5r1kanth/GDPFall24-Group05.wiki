@@ -44,7 +44,8 @@ The test plan aims to:
 | **Feature Description** | **List of Functional Requirements** | **Rationale** |  
 |-------------------------|------------------------------------|-------------|  
 | UI/UX Design | N/A | Requires visual validation. |  
-| Progress Tracking | 10 | Requires visual validation. |  
+| Progress Tracking | 10 | Requires visual validation. | 
+| Certificate generation | 7 | Need to complete the course. |   
 
 
 ## 3. Approach  
