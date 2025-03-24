@@ -25,19 +25,19 @@ The test plan aims to:
 
 | **Test Case No** | **Feature Description** | **List of Functional Requirements** |  
 |------------------|-------------------------|-------------------------------------|  
-| TC 1.1 | Validate the user registration API for successful registration and proper error handling. | FR 11.1, 11.2 |  
-| TC 2.1 | Validate the user login API for unsuccessful authentication and proper error handling. | FR 11.1, 11.2 |  
-| TC 2.2 | Validate the user login API for successful authentication and proper error handling. | FR 11.1, 11.2 |  
-| TC 3.1 | Validate the forgot password and reset password functionality, ensuring that users can securely reset their passwords. | FR 11.1, 11.2 |  
-| TC 4.1 | Validate course retrieval, course enrollment, and fetching enrolled courses for students. | FR 1.1, 1.2, 2.1, 2.2 |  
-| TC 5.1 | Validate the retrieval of course modules and lectures based on course and module IDs. | FR 1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 3.3, 4.1, 4.2 |  
-| TC 6.1 | Validate the retrieval of quizzes and their associated questions based on course and quiz IDs. | FR 1.3, 5.1, 5.2 | 
-| TC 7.1 | Validate the retrieval of quizzes and their associated questions based on course and quiz IDs and student submits the quiz. | FR 1.3, 5.1, 5.2, 6.1, 6.2 | 
-| TC 8.1 | Validate the API provides functionalities for managing courses, including adding, retrieving, and handling course enrollments. | FR 2.1, 2.2 | 
-| TC 9.1 | Validate the API provides endpoints for adding, editing, deleting, and retrieving modules within courses, ensuring robust transaction handling and data integrity. | FR 2.2, 3.1, 3.2 |  
-| TC 10.1 | Validate the correct functionality of adding, retrieving, updating, and deleting lectures in the system. | FR 2.1, 2.2, 3.1, 3.2, 3.3, 4.1, 4.2 | 
-| TC 11.1 | Validate the functionality of adding, retrieving, updating, and deleting quiz and quiz questions. | FR 2.2, 3.1, 3.2 | 
-| TC 12.1 | Validate the functionality of adding, retrieving, updating, and deleting assignments and submitted assignments. | FR 1.3, 2.1 |  
+| TC 1.1 | Validate the user registration API for successful registration and proper error handling. | FR 1.1 |  
+| TC 2.1 | Validate the user login API for unsuccessful authentication and proper error handling. | FR 1.2 |  
+| TC 2.2 | Validate the user login API for successful authentication and proper error handling. | FR 1.3 |  
+| TC 3.1 | Validate the forgot password and reset password functionality, ensuring that users can securely reset their passwords. | FR 1.4 |  
+| TC 4.1 | Validate course retrieval, course enrollment, and fetching enrolled courses for students. | FR 2.1 |  
+| TC 5.1 | Validate the retrieval of course modules and lectures based on course and module IDs. | FR 2.2 |  
+| TC 6.1 | Validate the retrieval of quizzes and their associated questions based on course and quiz IDs. | FR 3.1 | 
+| TC 7.1 | Validate the retrieval of quizzes and their associated questions based on course and quiz IDs and student submits the quiz. | FR 3.2 | 
+| TC 8.1 | Validate the API provides functionalities for managing courses, including adding, retrieving, and handling course enrollments. | FR 4.1 | 
+| TC 9.1 | Validate the API provides endpoints for adding, editing, deleting, and retrieving modules within courses, ensuring robust transaction handling and data integrity. | FR 4.2 |  
+| TC 10.1 | Validate the correct functionality of adding, retrieving, updating, and deleting lectures in the system. | FR 4.2 | 
+| TC 11.1 | Validate the functionality of adding, retrieving, updating, and deleting quiz and quiz questions. | FR 4.3 | 
+| TC 12.1 | Validate the functionality of adding, retrieving, updating, and deleting assignments and submitted assignments. | FR 4.4 |  
 
 ### 2.2 Features Not to be Tested  
 
