@@ -51,3 +51,5 @@
   - [**User Documentation**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/User-Documentation)
 - **Deployment Documentation**
   - [**Deployment Documentation**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Deployment-Documentation)
+- **Developer Documentation**
+  - [**Developer Documentation**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Developer-Documentation)
