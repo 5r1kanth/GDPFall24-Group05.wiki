@@ -30,13 +30,13 @@ To successfully deploy the backend, the following components are necessary:
 1. **Authorize GitHub Access**:  
    - In the Railway dashboard, grant Railway permission to access your GitHub repositories.  
 2. **Select the Repository**:  
-   - Choose the `onlinelearningproject` repository (or your project's repository name) that contains the backend code.  
+   - Choose the `[GDPFall24-Group05](https://github.com/5r1kanth/GDPFall24-Group05)` repository that contains the backend code.  
 
 ### **Step 3: Set Up a New Service**  
 1. **Create a New Service**:  
    - Click **"New Project"** and select **"Deploy from GitHub."**  
 2. **Choose the Backend Repository**:  
-   - Select your `onlinelearningproject` repository from the available options.  
+   - Select your `GDPFall24-Group05` repository from the available options.  
 
 ### **Step 4: Configure Environment Variables**  
 1. **Access Environment Settings**:  
