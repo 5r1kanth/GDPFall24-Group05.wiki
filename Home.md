@@ -49,6 +49,7 @@
   - [**Test Plan - Updated**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Test-Plan-%E2%80%90-Updated)
 - **User Documentation**
   - [**User Documentation**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/User-Documentation)
+  - [**User Documentation**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/User-Document-%E2%80%90-Updated)
 - **Deployment Documentation**
   - [**Deployment Documentation**](https://github.com/5r1kanth/GDPFall24-Group05/wiki/Deployment-Documentation)
 - **Developer Documentation**
