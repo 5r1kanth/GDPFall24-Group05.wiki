@@ -5,9 +5,9 @@
 | FR 5.1      | The system SHALL provide quizzes for course assessment                                 | Unit Testing  |      [TC 6.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%206.1.xlsx)       |
 | FR 5.3      | The system MAY allow learners to retry quizzes after receiving feedback                | Unit Testing  |      [TC 7.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%207.1.xlsx)       |
 | FR 6.2      | The system SHOULD provide an interface for instructors to enter grades and comments for each quiz or assignment | Unit Testing  |    [TC 12.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%2012.1.xlsx)         |
-| FR 10.2     | The system SHOULD allow learners to view their quiz results and progress in real-time  | Unit Testing  |             |
-| FR 11.1     | The system SHALL manage permissions to ensure only authorized users can access specific features | Unit Testing  |             |
-| FR 11.2     | The system SHALL NOT allow students to change course content or access features meant for instructors | Unit Testing  |             |
+| FR 10.2     | The system SHOULD allow learners to view their quiz results and progress in real-time  | Unit Testing  |      [TC 4.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%204.1.xlsx)       |
+| FR 11.1     | The system SHALL manage permissions to ensure only authorized users can access specific features | Unit Testing  |      [TC 1.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%201.1.xlsx)       |
+| FR 11.2     | The system SHALL NOT allow students to change course content or access features meant for instructors | Unit Testing  |     [TC 2.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%202.1.xlsx)        |
 
 ## Completed(Has tests but needs more tests or fixes)
 | Requirement | Test Case Description                                                                                              | Test Type     | Test Source |
