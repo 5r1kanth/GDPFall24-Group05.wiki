@@ -12,11 +12,11 @@
 ## Completed(Has tests but needs more tests or fixes)
 | Requirement | Test Case Description                                                                                              | Test Type     | Test Source |
 |-------------|---------------------------------------------------------------------------------------------------------------------|---------------|-------------|
-| FR 1.1      | The system SHALL allow instructors to create new courses, including uploading video lectures and downloadable materials. | Unit Testing  |             |
-| FR 1.3      | The system MAY enable instructors to create quizzes and assignments as part of the course content                  | Unit Testing  |             |
-| FR 2.1      | The system SHALL allow instructors to manage existing courses, including updating content and materials            | Unit Testing  |             |
-| FR 4.1      | The system SHALL allow instructors to upload and provide downloadable materials for each course                    | Unit Testing  |             |
-| FR 6.1      | The system SHALL allow instructors to manually grade quizzes and assignments                                        | Unit Testing  |             |
+| FR 1.1      | The system SHALL allow instructors to create new courses, including uploading video lectures and downloadable materials. | Unit Testing  |     [TC 10.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%2010.1.xlsx)        |
+| FR 1.3      | The system MAY enable instructors to create quizzes and assignments as part of the course content                  | Unit Testing  |             [TC 6.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%206.1.xlsx)|
+| FR 2.1      | The system SHALL allow instructors to manage existing courses, including updating content and materials            | Unit Testing  |             [TC 9.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%209.1.xlsx)|
+| FR 4.1      | The system SHALL allow instructors to upload and provide downloadable materials for each course                    | Unit Testing  |             [TC 8.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%208.1.xlsx)|
+| FR 6.1      | The system SHALL allow instructors to manually grade quizzes and assignments                                        | Unit Testing  |             [TC 7.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%207.1.xlsx)|
 
 
 ## Completed(Untestable)
