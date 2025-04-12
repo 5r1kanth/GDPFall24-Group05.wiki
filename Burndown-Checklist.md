@@ -2,7 +2,6 @@
 | Requirement | Test Case Description                                                                 | Test Type     | Test Source |
 |-------------|----------------------------------------------------------------------------------------|---------------|-------------|
 | FR 2.2      | The system SHOULD provide tools for instructors to organize course content effectively, such as modules or units | Unit Testing  |             |
-| FR 4.2      | The system SHOULD support various file formats for downloadable content, such as PDFs, documents, and presentations | Unit Testing  |             |
 | FR 5.1      | The system SHALL provide quizzes for course assessment                                 | Unit Testing  |             |
 | FR 5.3      | The system MAY allow learners to retry quizzes after receiving feedback                | Unit Testing  |             |
 | FR 6.2      | The system SHOULD provide an interface for instructors to enter grades and comments for each quiz or assignment | Unit Testing  |             |
@@ -39,6 +38,7 @@
 | FR 6.2      | The system SHOULD allow customization of certificates to match institutional branding                                                            | its comes under UI testing     |
 | FR 9.1      | The system SHOULD provide a robust search feature that allows learners to find courses using various criteria, such as keywords, difficulty levels, topics, or instructor names | its comes under UI testing     |
 | FR 9.2      | The system SHOULD enable users to search across multiple course attributes (e.g., content type, course duration) to ensure they can easily locate the most relevant courses | its comes under UI testing     |
+| FR 4.2      | The system SHOULD support various file formats for downloadable content, such as PDFs, documents, and presentations | Unit Testing  |             |
 
 
 ## Uncompleted
