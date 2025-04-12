@@ -1,10 +1,11 @@
 ## Completed(Completely tested and working)
 | Requirement | Test Case Description                                                                 | Test Type     | Test Source |
 |-------------|----------------------------------------------------------------------------------------|---------------|-------------|
-| FR 2.2      | The system SHOULD provide tools for instructors to organize course content effectively, such as modules or units | Unit Testing  |             |
-| FR 5.1      | The system SHALL provide quizzes for course assessment                                 | Unit Testing  |             |
-| FR 5.3      | The system MAY allow learners to retry quizzes after receiving feedback                | Unit Testing  |             |
-| FR 6.2      | The system SHOULD provide an interface for instructors to enter grades and comments for each quiz or assignment | Unit Testing  |             |
+| FR 2.2      | The system SHOULD provide tools for instructors to organize course content effectively, such as modules or units | Unit Testing  |  [TC 4.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%204.1.xlsx)           |
+| FR 4.2      | The system SHOULD support various file formats for downloadable content, such as PDFs, documents, and presentations | Unit Testing  |  [TC 12.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%2012.1.xlsx)           |
+| FR 5.1      | The system SHALL provide quizzes for course assessment                                 | Unit Testing  |      [TC 6.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%206.1.xlsx)       |
+| FR 5.3      | The system MAY allow learners to retry quizzes after receiving feedback                | Unit Testing  |      [TC 7.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%207.1.xlsx)       |
+| FR 6.2      | The system SHOULD provide an interface for instructors to enter grades and comments for each quiz or assignment | Unit Testing  |    [TC 12.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%2012.1.xlsx)         |
 | FR 10.2     | The system SHOULD allow learners to view their quiz results and progress in real-time  | Unit Testing  |             |
 | FR 11.1     | The system SHALL manage permissions to ensure only authorized users can access specific features | Unit Testing  |             |
 | FR 11.2     | The system SHALL NOT allow students to change course content or access features meant for instructors | Unit Testing  |             |
@@ -38,7 +39,6 @@
 | FR 6.2      | The system SHOULD allow customization of certificates to match institutional branding                                                            | its comes under UI testing     |
 | FR 9.1      | The system SHOULD provide a robust search feature that allows learners to find courses using various criteria, such as keywords, difficulty levels, topics, or instructor names | its comes under UI testing     |
 | FR 9.2      | The system SHOULD enable users to search across multiple course attributes (e.g., content type, course duration) to ensure they can easily locate the most relevant courses | its comes under UI testing     |
-| FR 4.2      | The system SHOULD support various file formats for downloadable content, such as PDFs, documents, and presentations | Unit Testing  |             |
 
 
 ## Uncompleted
