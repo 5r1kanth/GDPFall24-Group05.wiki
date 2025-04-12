@@ -34,9 +34,12 @@
 | FR 10.1     | The system SHALL track learner progress through courses, displaying detailed reports on strengths and areas for improvement | its comes under UI testing                  |
 
 ## Completed(Untested)
-| Requirement | Test Case Description                                                                              |
-|-------------|---------------------------------------------------------------------------------------------------|
-| FR 6.2      | The system SHOULD allow customization of certificates to match institutional branding            |
+| Requirement | Test Case Description                                                                                                                             | Reason                          |
+|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|
+| FR 6.2      | The system SHOULD allow customization of certificates to match institutional branding                                                            | its comes under UI testing     |
+| FR 9.1      | The system SHOULD provide a robust search feature that allows learners to find courses using various criteria, such as keywords, difficulty levels, topics, or instructor names | its comes under UI testing     |
+| FR 9.2      | The system SHOULD enable users to search across multiple course attributes (e.g., content type, course duration) to ensure they can easily locate the most relevant courses | its comes under UI testing     |
+
 
 ## Uncompleted
 | Requirement | Test Case Description                                                                                         |
