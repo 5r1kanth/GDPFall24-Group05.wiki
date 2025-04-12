@@ -2,7 +2,6 @@
 | Requirement | Test Case Description                                                                 | Test Type     | Test Source |
 |-------------|----------------------------------------------------------------------------------------|---------------|-------------|
 | FR 2.2      | The system SHOULD provide tools for instructors to organize course content effectively, such as modules or units | Unit Testing  |  [TC 4.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%204.1.xlsx)           |
-| FR 4.2      | The system SHOULD support various file formats for downloadable content, such as PDFs, documents, and presentations | Unit Testing  |  [TC 12.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%2012.1.xlsx)           |
 | FR 5.1      | The system SHALL provide quizzes for course assessment                                 | Unit Testing  |      [TC 6.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%206.1.xlsx)       |
 | FR 5.3      | The system MAY allow learners to retry quizzes after receiving feedback                | Unit Testing  |      [TC 7.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%207.1.xlsx)       |
 | FR 6.2      | The system SHOULD provide an interface for instructors to enter grades and comments for each quiz or assignment | Unit Testing  |    [TC 12.1](https://github.com/5r1kanth/GDPFall24-Group05/blob/main/Test%20Cases/TC%2012.1.xlsx)         |
@@ -18,7 +17,7 @@
 | FR 2.1      | The system SHALL allow instructors to manage existing courses, including updating content and materials            | Unit Testing  |             |
 | FR 4.1      | The system SHALL allow instructors to upload and provide downloadable materials for each course                    | Unit Testing  |             |
 | FR 6.1      | The system SHALL allow instructors to manually grade quizzes and assignments                                        | Unit Testing  |             |
-| FR 7.3      | The system SHALL NOT issue certificates unless all course requirements are completed and verified                  | Unit Testing  |             |
+
 
 ## Completed(Untestable)
 | Requirement | Test Case Description                                                                                          | Reason                                      |
@@ -36,10 +35,11 @@
 ## Completed(Untested)
 | Requirement | Test Case Description                                                                                                                             | Reason                          |
 |-------------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|
+| FR 4.2      | The system SHOULD support various file formats for downloadable content, such as PDFs, documents, and presentations | Comes under Manual Testing  |
 | FR 6.2      | The system SHOULD allow customization of certificates to match institutional branding                                                            | its comes under UI testing     |
 | FR 9.1      | The system SHOULD provide a robust search feature that allows learners to find courses using various criteria, such as keywords, difficulty levels, topics, or instructor names | its comes under UI testing     |
 | FR 9.2      | The system SHOULD enable users to search across multiple course attributes (e.g., content type, course duration) to ensure they can easily locate the most relevant courses | its comes under UI testing     |
-
+| FR 7.3      | The system SHALL NOT issue certificates unless all course requirements are completed and verified                  |   |
 
 ## Uncompleted
 | Requirement | Test Case Description                                                                                         |
